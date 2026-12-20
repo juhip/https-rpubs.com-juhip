@@ -1,0 +1,22 @@
+slug,title,s3_url
+live_pricing_MP,Mock pricing zones,https://rstudio-pubs-static.s3.amazonaws.com/368078_4145702c9d224805a2748c89d86c5949.html
+OD_matching_tendency,Clustering origin-destination pairs based on their matching tendency,https://rstudio-pubs-static.s3.amazonaws.com/361095_fb9c572497224b34810df2c79a5c0a10.html
+top_25_routes_EP,Source-destination based demand,https://rstudio-pubs-static.s3.amazonaws.com/340273_1a42f605f83549d3a458db7aa49a91e9.html
+top-25-routes-MP,Time-variant top demand routes,https://rstudio-pubs-static.s3.amazonaws.com/340200_335cbf81d10b4c4caf0252c660104fcc.html
+routes-morethan125-hourflag,Time-variant top 100 routes plot with dummy metrics,https://rstudio-pubs-static.s3.amazonaws.com/338021_38bbbbbbd2c742ddbbb5985c8df04e4a.html
+routes-booking-2km,Source-destination based radius allocation modeling for matching,https://rstudio-pubs-static.s3.amazonaws.com/337805_a77c6231213045aaacd7a7f6ebb53599.html
+dest_transit_share_pattern,Output cluster plots based on common source,https://rstudio-pubs-static.s3.amazonaws.com/333367_78945872fc014d12bbbd2e8ff3eb76bb.html
+transit_share_source_pattern,Source-based clustering group 1 plot,https://rstudio-pubs-static.s3.amazonaws.com/333353_737e3060e5e34a588e85ee595db66cf3.html
+share-transit-priority-routes,Source-destination based clustering plot,https://rstudio-pubs-static.s3.amazonaws.com/330003_5deb17525c004a11bfa13358ac767475.html
+transit_share_cluster_routes,Transit-share cluster routes,https://rstudio-pubs-static.s3.amazonaws.com/329645_4453b7e445694232a661fb08557e10f4.html
+transit-share-clustering,Analysis of share rides vs transit routes,https://rstudio-pubs-static.s3.amazonaws.com/325670_cb9b21d62acb48bcac130bacf6dd5146.html
+from_manyata,Top destinations leaflet heatmap from one source (Manyata),https://rstudio-pubs-static.s3.amazonaws.com/304450_f6c9e714971f41d6afb74ee8680185d9.html
+to_manyata_pattern,To Manyata heatmap (top locations),https://rstudio-pubs-static.s3.amazonaws.com/304214_b6899acbd55f4eb18ed105f7631587fe.html
+blore-demand,Bangalore demand polygons and geohashes,https://rstudio-pubs-static.s3.amazonaws.com/303164_23e78e6ac3934050b1943607b64bee4f.html
+single_trip_routes,Loss-incurring routes,https://rstudio-pubs-static.s3.amazonaws.com/300310_200f092b70bc4a45ac6a4d99e42d3d4e.html
+demand_blore,Bangalore flat-fare expansion plot,https://rstudio-pubs-static.s3.amazonaws.com/300051_09a7a75f0db049688a81bf89c1e3ec11.html
+blore-dead,Bangalore dead hours: idle cabs and geohash demand,https://rstudio-pubs-static.s3.amazonaws.com/299417_8a8bc36176f14e03abb23ebcbd42a805.html
+univariate,Automated univariate analysis,https://rstudio-pubs-static.s3.amazonaws.com/295102_8c192f5551a843f39dc96151be9f1832.html
+transition-delhi,Delhi demand polygons and geohashes,https://rstudio-pubs-static.s3.amazonaws.com/292320_d6d1f53816e9415380a0db6683284055.html
+bangalore_to_airport_heatmap,To Bangalore airport heatmap (density-based leaflet),https://rstudio-pubs-static.s3.amazonaws.com/289514_0fe74e661b0e4a338c0c007e8e170313.html
+ff-live,Locations plot by category (univariate),https://rstudio-pubs-static.s3.amazonaws.com/281598_7509ec465bbd4613898d2b9456aa82ea.html
